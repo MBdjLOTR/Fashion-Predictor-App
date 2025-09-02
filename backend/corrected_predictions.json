@@ -1,0 +1,52 @@
+[
+  {
+    "image": "dress1.jpg",
+    "predicted": "Skirt",
+    "actual": "Dress"
+  },
+  {
+    "image": "shirt1.jpg",
+    "predicted": "T-Shirt",
+    "actual": "Shirt"
+  },
+  {
+    "image": "pants1.jpg",
+    "predicted": "Shorts",
+    "actual": "Pants"
+  },
+  {
+    "image": "jacket1.jpg",
+    "predicted": "Coat",
+    "actual": "Jacket"
+  },
+  {
+    "image": "hat1.jpg",
+    "predicted": "Cap",
+    "actual": "Hat"
+  },
+  {
+    "image": "shoe1.jpg",
+    "predicted": "Sandal",
+    "actual": "Shoe"
+  },
+  {
+    "image": "top1.jpg",
+    "predicted": "Blouse",
+    "actual": "Top"
+  },
+  {
+    "image": "jeans1.jpg",
+    "predicted": "Trousers",
+    "actual": "Jeans"
+  },
+  {
+    "image": "scarf1.jpg",
+    "predicted": "Shawl",
+    "actual": "Scarf"
+  },
+  {
+    "image": "bag1.jpg",
+    "predicted": "Purse",
+    "actual": "Bag"
+  }
+]
